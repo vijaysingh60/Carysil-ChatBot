@@ -31,6 +31,26 @@ const STATE_BOX = {
   "West Bengal": [21.5, 27.3, 85.8, 89.9],
   Sikkim: [27.0, 28.2, 88.0, 88.95],
   "Dadra and Nagar Haveli and Daman and Diu": [19.9, 20.8, 70.8, 73.3],
+  "Tamil Nadu": [8.0, 13.6, 76.2, 80.4],
+  Kerala: [8.1, 12.8, 74.8, 77.5],
+  Karnataka: [11.5, 18.5, 74.0, 78.6],
+  Rajasthan: [23.0, 30.2, 69.4, 78.3],
+  "Uttar Pradesh": [23.8, 30.5, 77.0, 84.7],
+  Delhi: [28.4, 28.9, 76.8, 77.4],
+  Haryana: [27.6, 30.95, 74.4, 77.6],
+  Punjab: [29.5, 32.6, 73.8, 77.0],
+  Chandigarh: [30.6, 30.85, 76.65, 76.9],
+  Uttarakhand: [28.7, 31.5, 77.5, 81.1],
+  "Himachal Pradesh": [30.3, 33.3, 75.5, 79.1],
+  "Jammu and Kashmir": [32.2, 37.1, 73.7, 80.4],
+  Ladakh: [32.0, 36.0, 75.0, 80.5],
+  Assam: [24.0, 28.3, 89.6, 96.1],
+  Meghalaya: [25.0, 26.2, 89.8, 92.9],
+  "Arunachal Pradesh": [26.6, 29.5, 91.5, 97.5],
+  Manipur: [23.8, 25.8, 92.9, 94.8],
+  Mizoram: [21.9, 24.6, 92.2, 93.5],
+  Nagaland: [25.1, 27.1, 93.2, 95.4],
+  Puducherry: [10.7, 12.1, 79.6, 80.0],
 };
 const INDIA_BOX = [6, 37.5, 68, 98];
 const CITY_LIKE = new Set(["city", "town", "municipality", "village", "suburb", "borough"]);
@@ -54,10 +74,10 @@ const SPELLING = {
 const UNSERVED = [
   ["hyderabad", "Telangana"], ["secunderabad", "Telangana"], ["warangal", "Telangana"], ["karimnagar", "Telangana"],
   ["nizamabad", "Telangana"], ["khammam", "Telangana"],
-  ["mumbai", "Maharashtra"], ["navi mumbai", "Maharashtra"], ["thane", "Maharashtra"], ["nagpur", "Maharashtra"],
-  ["delhi", "Delhi"], ["new delhi", "Delhi"], ["delhi ncr", "Delhi"], ["ncr", "Delhi"], ["noida", "Uttar Pradesh"], ["greater noida", "Uttar Pradesh"],
-  ["gurgaon", "Haryana"], ["gurugram", "Haryana"], ["faridabad", "Haryana"], ["ghaziabad", "Uttar Pradesh"],
-  ["bangalore", "Karnataka"], ["bengaluru", "Karnataka"], ["mysore", "Karnataka"], ["mysuru", "Karnataka"],
+  ["mumbai", "Maharashtra"], ["nagpur", "Maharashtra"],
+  ["delhi", "Delhi"], ["noida", "Uttar Pradesh"], ["greater noida", "Uttar Pradesh"],
+  ["gurugram", "Haryana"], ["faridabad", "Haryana"], ["ghaziabad", "Uttar Pradesh"],
+  ["bangalore", "Karnataka"], ["mysore", "Karnataka"], ["mysuru", "Karnataka"],
   ["mangalore", "Karnataka"], ["mangaluru", "Karnataka"], ["hubli", "Karnataka"], ["belgaum", "Karnataka"],
   ["belagavi", "Karnataka"],
   ["chennai", "Tamil Nadu"], ["coimbatore", "Tamil Nadu"], ["madurai", "Tamil Nadu"], ["salem", "Tamil Nadu"],
@@ -93,7 +113,7 @@ async function geocode(query, mustMention) {
     try {
       const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&q=${encodeURIComponent(query)}`;
       const res = await fetch(url, {
-        headers: { "User-Agent": "carysil-chatbot-dealer-geo/1.0 (vsp.krashi@gmail.com)", "Accept-Language": "en" },
+        headers: { "User-Agent": "carysil-chatbot-dealer-geo/1.0", "Accept-Language": "en" },
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const results = await res.json();
@@ -113,6 +133,11 @@ async function geocode(query, mustMention) {
   return null;
 }
 
+// Incremental: keep coordinates already looked up (and checked) so only new cities hit the network.
+// Pass --full to look everything up again.
+const prior = process.argv.includes("--full")
+  ? { served: {}, unserved: {} }
+  : JSON.parse(fs.readFileSync(path.join(root, "data/dealerGeo.json"), "utf8"));
 const served = {};
 const unserved = {};
 const suspect = [];
@@ -126,6 +151,10 @@ for (const d of dealers) {
 let n = 0;
 for (const [key, count] of cities) {
   const [city, state] = key.split("|");
+  if (prior.served[key]) {
+    served[key] = prior.served[key];
+    continue;
+  }
   const stateShort = state.startsWith("Dadra") ? "Dadra and Nagar Haveli" : state;
   const g = await geocode(`${SPELLING[city] ?? city}, ${stateShort}, India`, stateShort);
   await sleep(1100);
@@ -140,6 +169,10 @@ for (const [key, count] of cities) {
 }
 
 for (const [name, state] of UNSERVED) {
+  if (prior.unserved[name]) {
+    unserved[name] = prior.unserved[name];
+    continue;
+  }
   const g = await geocode(state ? `${name}, ${state}, India` : `${name}, India`, state ?? name);
   await sleep(1100);
   if (g && inBox(g.lat, g.lon, INDIA_BOX)) {

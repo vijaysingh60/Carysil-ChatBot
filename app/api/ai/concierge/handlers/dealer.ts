@@ -92,7 +92,12 @@ const CITY_ALIASES: Record<string, string> = {
   calcutta: "kolkata",
   hoshangabad: "narmdapuram",
   narmadapuram: "narmdapuram",
-  gurugram: "gurgaon",
+  gurgaon: "gurugram",
+  bengaluru: "bangalore",
+  kochi: "ernakulam",
+  cochin: "ernakulam",
+  kozhikode: "calicut",
+  thiruvananthapuram: "trivandrum",
 };
 
 /** Lowercase, drop dots ("M.P." → "mp"), turn every other symbol into a space. */

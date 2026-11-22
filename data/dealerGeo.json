@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-21",
+ "generated": "2026-11-22",
  "served": {
   "Bhavnagar|Gujarat": [
    21.772,
@@ -736,6 +736,702 @@
   "Angul|Odisha": [
    21.103,
    84.954
+  ],
+  "Taala Gir|Gujarat": [
+   21.056,
+   70.53
+  ],
+  "Madhapar Bhuj|Gujarat": [
+   23.24,
+   69.708
+  ],
+  "Ahmednagar|Maharashtra": [
+   19.093,
+   74.749
+  ],
+  "Munchar|Maharashtra": [
+   19.003,
+   73.943
+  ],
+  "Indoe|Madhya Pradesh": [
+   22.757,
+   75.887
+  ],
+  "Midnapore Town|West Bengal": [
+   22.424,
+   87.321
+  ],
+  "Tinsukia|Assam": [
+   27.488,
+   95.36
+  ],
+  "Dibrugarh|Assam": [
+   27.484,
+   94.902
+  ],
+  "Lakhimpur|Assam": [
+   27.176,
+   94.199
+  ],
+  "Shillong|Meghalaya": [
+   25.576,
+   91.883
+  ],
+  "Guwahati|Assam": [
+   26.181,
+   91.754
+  ],
+  "Imphal|Manipur": [
+   24.799,
+   93.936
+  ],
+  "Tezpur|Assam": [
+   26.623,
+   92.798
+  ],
+  "Bijoynagar|West Bengal": [
+   22.12,
+   88.768
+  ],
+  "Itanagar|Arunachal Pradesh": [
+   27.098,
+   93.624
+  ],
+  "Ziro|Arunachal Pradesh": [
+   27.539,
+   93.815
+  ],
+  "Churachandpur|Manipur": [
+   24.347,
+   93.699
+  ],
+  "Jowai|Meghalaya": [
+   25.443,
+   92.197
+  ],
+  "Arunachal Pradesh|Arunachal Pradesh": [
+   29.111,
+   95.381
+  ],
+  "Mizoram|Mizoram": [
+   23.217,
+   92.795
+  ],
+  "Nirjuli|Arunachal Pradesh": [
+   27.128,
+   93.747
+  ],
+  "Diphu|Assam": [
+   25.846,
+   93.438
+  ],
+  "Tura|Meghalaya": [
+   25.513,
+   90.217
+  ],
+  "Nagaon|Assam": [
+   26.348,
+   92.686
+  ],
+  "Jorhat|Assam": [
+   26.758,
+   94.208
+  ],
+  "Pasighat|Arunachal Pradesh": [
+   28.059,
+   95.332
+  ],
+  "Sivasagar|Assam": [
+   26.983,
+   94.639
+  ],
+  "Goalpara|Assam": [
+   26.178,
+   90.623
+  ],
+  "Aizawl|Mizoram": [
+   23.728,
+   92.718
+  ],
+  "Bongaigaon|Assam": [
+   26.48,
+   90.558
+  ],
+  "East Khasi Hills|Meghalaya": [
+   25.402,
+   91.832
+  ],
+  "Rangia|Assam": [
+   26.444,
+   91.617
+  ],
+  "Kokrajhar|Assam": [
+   26.491,
+   90.122
+  ],
+  "Dhemaji|Assam": [
+   27.595,
+   94.725
+  ],
+  "Bokajan|Assam": [
+   26.024,
+   93.771
+  ],
+  "Dimapur|Nagaland": [
+   25.912,
+   93.722
+  ],
+  "Nalbari|Assam": [
+   26.353,
+   91.398
+  ],
+  "Kohima|Nagaland": [
+   25.662,
+   94.102
+  ],
+  "Pathsala|Assam": [
+   26.505,
+   91.178
+  ],
+  "Jaipur|Rajasthan": [
+   26.915,
+   75.819
+  ],
+  "Sikar|Rajasthan": [
+   27.609,
+   75.14
+  ],
+  "Ajmer|Rajasthan": [
+   26.469,
+   74.639
+  ],
+  "Jhunjhunu|Rajasthan": [
+   28.129,
+   75.399
+  ],
+  "Hanumangarh|Rajasthan": [
+   29.615,
+   74.29
+  ],
+  "Sri Ganganagar|Rajasthan": [
+   29.927,
+   73.876
+  ],
+  "Kishangarh|Rajasthan": [
+   25.537,
+   72.919
+  ],
+  "Behror|Rajasthan": [
+   27.89,
+   76.286
+  ],
+  "Shri Karanpur|Rajasthan": [
+   29.843,
+   73.458
+  ],
+  "Bikaner|Rajasthan": [
+   28.016,
+   73.317
+  ],
+  "Fatehpur|Rajasthan": [
+   25.112,
+   76.581
+  ],
+  "Bharatpur|Rajasthan": [
+   27.215,
+   77.499
+  ],
+  "Pali|Rajasthan": [
+   25.768,
+   73.328
+  ],
+  "Beawar|Rajasthan": [
+   26.099,
+   74.313
+  ],
+  "Karauli|Rajasthan": [
+   26.516,
+   77.057
+  ],
+  "Alwar|Rajasthan": [
+   27.565,
+   76.613
+  ],
+  "Udaipur|Rajasthan": [
+   24.579,
+   73.686
+  ],
+  "Banswara|Rajasthan": [
+   23.55,
+   74.446
+  ],
+  "Bhilwara|Rajasthan": [
+   25.348,
+   74.636
+  ],
+  "Chittorgarh|Rajasthan": [
+   24.884,
+   74.624
+  ],
+  "Pratapgarh|Rajasthan": [
+   24.023,
+   74.625
+  ],
+  "Nathdwara|Rajasthan": [
+   24.93,
+   73.822
+  ],
+  "Sagwara|Rajasthan": [
+   23.673,
+   74.025
+  ],
+  "Gurugram|Haryana": [
+   28.465,
+   77.03
+  ],
+  "Gurugram|Delhi": [
+   28.627,
+   77.078
+  ],
+  "Faridabad|Haryana": [
+   28.403,
+   77.311
+  ],
+  "Kanpur|Uttar Pradesh": [
+   26.461,
+   80.322
+  ],
+  "Chandauli|Uttar Pradesh": [
+   25.126,
+   83.249
+  ],
+  "Agra|Uttar Pradesh": [
+   27.175,
+   78.01
+  ],
+  "Mathura|Uttar Pradesh": [
+   27.496,
+   77.686
+  ],
+  "Aligarh|Uttar Pradesh": [
+   27.882,
+   78.069
+  ],
+  "Moradabad|Uttar Pradesh": [
+   28.833,
+   78.773
+  ],
+  "Saharanpur|Uttar Pradesh": [
+   29.964,
+   77.543
+  ],
+  "Jhansi|Uttar Pradesh": [
+   25.45,
+   78.58
+  ],
+  "Meerut|Uttar Pradesh": [
+   28.996,
+   77.706
+  ],
+  "Etawah|Uttar Pradesh": [
+   26.716,
+   79.092
+  ],
+  "Lucknow|Uttar Pradesh": [
+   26.838,
+   80.935
+  ],
+  "Varanasi|Uttar Pradesh": [
+   25.336,
+   83.008
+  ],
+  "South Delhi|Delhi": [
+   28.499,
+   77.174
+  ],
+  "East Delhi|Delhi": [
+   28.625,
+   77.296
+  ],
+  "North/West Delhi|Delhi": [
+   28.706,
+   77.109
+  ],
+  "Noida|Uttar Pradesh": [
+   28.571,
+   77.327
+  ],
+  "Greater Noida|Uttar Pradesh": [
+   28.467,
+   77.514
+  ],
+  "Ghaziabad|Uttar Pradesh": [
+   28.671,
+   77.412
+  ],
+  "Police Station|Uttar Pradesh": [
+   25.258,
+   82.997
+  ],
+  "Ganderbal|Jammu and Kashmir": [
+   34.289,
+   75.041
+  ],
+  "Srinagar|Jammu and Kashmir": [
+   34.075,
+   74.82
+  ],
+  "Anantnag|Jammu and Kashmir": [
+   33.737,
+   75.146
+  ],
+  "Sopore|Jammu and Kashmir": [
+   34.287,
+   74.463
+  ],
+  "Jammu|Jammu and Kashmir": [
+   32.719,
+   74.858
+  ],
+  "Leh|Ladakh": [
+   34.164,
+   77.585
+  ],
+  "Mumbai|Maharashtra": [
+   19.055,
+   72.869
+  ],
+  "Bangalore|Karnataka": [
+   12.977,
+   77.59
+  ],
+  "Chennai|Tamil Nadu": [
+   13.08,
+   80.281
+  ],
+  "Vellore|Tamil Nadu": [
+   12.907,
+   79.131
+  ],
+  "Kanchipuram|Tamil Nadu": [
+   12.836,
+   79.705
+  ],
+  "Pondicherry|Puducherry": [
+   11.934,
+   79.831
+  ],
+  "Tiruvannamalai|Tamil Nadu": [
+   12.234,
+   79.076
+  ],
+  "Katpadi|Tamil Nadu": [
+   12.976,
+   79.136
+  ],
+  "Trichy|Tamil Nadu": [
+   10.807,
+   78.688
+  ],
+  "Karur|Tamil Nadu": [
+   10.96,
+   78.081
+  ],
+  "Dindigul|Tamil Nadu": [
+   10.366,
+   77.969
+  ],
+  "Perambalur|Tamil Nadu": [
+   11.236,
+   78.869
+  ],
+  "Pudukkottai|Tamil Nadu": [
+   10.383,
+   78.819
+  ],
+  "Thanjavur|Tamil Nadu": [
+   10.786,
+   79.138
+  ],
+  "Nagapattinam|Tamil Nadu": [
+   10.765,
+   79.843
+  ],
+  "Kumbakonam|Tamil Nadu": [
+   10.96,
+   79.382
+  ],
+  "Tirunelveli|Tamil Nadu": [
+   8.733,
+   77.71
+  ],
+  "Kanyakumari|Tamil Nadu": [
+   8.079,
+   77.55
+  ],
+  "Tuticorin|Tamil Nadu": [
+   8.805,
+   78.145
+  ],
+  "Thoothukudi|Tamil Nadu": [
+   8.805,
+   78.145
+  ],
+  "Thenkasi|Tamil Nadu": [
+   10.546,
+   79.597
+  ],
+  "Coimbatore|Tamil Nadu": [
+   11.002,
+   76.963
+  ],
+  "Erode|Tamil Nadu": [
+   11.331,
+   77.728
+  ],
+  "Tirupur|Tamil Nadu": [
+   11.167,
+   77.347
+  ],
+  "Salem|Tamil Nadu": [
+   11.655,
+   78.158
+  ],
+  "Namakkal|Tamil Nadu": [
+   11.219,
+   78.168
+  ],
+  "Krishnagiri|Tamil Nadu": [
+   12.515,
+   78.009
+  ],
+  "Avinashi|Tamil Nadu": [
+   11.19,
+   77.268
+  ],
+  "Madurai|Tamil Nadu": [
+   9.926,
+   78.114
+  ],
+  "Hisar|Haryana": [
+   29.156,
+   75.729
+  ],
+  "Sirsa|Haryana": [
+   29.537,
+   75.038
+  ],
+  "Ellenabad|Haryana": [
+   29.452,
+   74.663
+  ],
+  "Dabwali|Haryana": [
+   29.949,
+   74.737
+  ],
+  "Ratia|Haryana": [
+   29.686,
+   75.575
+  ],
+  "Bhiwani|Haryana": [
+   28.793,
+   76.139
+  ],
+  "Charkhi Dadri|Haryana": [
+   28.592,
+   76.272
+  ],
+  "Rewari|Haryana": [
+   28.196,
+   76.617
+  ],
+  "Narnaul|Haryana": [
+   28.044,
+   76.106
+  ],
+  "Jhajjar|Haryana": [
+   28.596,
+   76.651
+  ],
+  "Mahendragarh|Haryana": [
+   28.133,
+   76.17
+  ],
+  "Bahadurgarh|Haryana": [
+   28.693,
+   76.933
+  ],
+  "Rohtak|Haryana": [
+   28.901,
+   76.58
+  ],
+  "Gohana|Haryana": [
+   29.137,
+   76.705
+  ],
+  "Panipat|Haryana": [
+   29.391,
+   76.977
+  ],
+  "Sonipat|Haryana": [
+   28.995,
+   77.023
+  ],
+  "Karnal|Haryana": [
+   29.68,
+   76.99
+  ],
+  "Kurukshetra|Haryana": [
+   29.969,
+   76.848
+  ],
+  "Pehowa|Haryana": [
+   29.978,
+   76.583
+  ],
+  "Ambala city|Haryana": [
+   30.378,
+   76.765
+  ],
+  "Jagadhari|Haryana": [
+   30.169,
+   77.302
+  ],
+  "Kaithal|Haryana": [
+   29.8,
+   76.399
+  ],
+  "Cheeka|Haryana": [
+   30.048,
+   76.334
+  ],
+  "Jind|Haryana": [
+   29.315,
+   76.314
+  ],
+  "Julana|Haryana": [
+   29.123,
+   76.403
+  ],
+  "Hansi|Haryana": [
+   29.105,
+   75.963
+  ],
+  "Kasaragod|Kerala": [
+   12.504,
+   74.991
+  ],
+  "Kannur|Kerala": [
+   11.876,
+   75.374
+  ],
+  "Calicut|Kerala": [
+   11.245,
+   75.775
+  ],
+  "Wayanad|Kerala": [
+   11.715,
+   76.127
+  ],
+  "Malappuram|Kerala": [
+   11.043,
+   76.081
+  ],
+  "Palakkad|Kerala": [
+   10.768,
+   76.652
+  ],
+  "Thrissur|Kerala": [
+   10.479,
+   76.274
+  ],
+  "Ernakulam|Kerala": [
+   9.984,
+   76.274
+  ],
+  "Alappuzha|Kerala": [
+   9.5,
+   76.412
+  ],
+  "Idukki|Kerala": [
+   9.815,
+   76.999
+  ],
+  "Kottayam|Kerala": [
+   9.592,
+   76.522
+  ],
+  "Pathanamthitta|Kerala": [
+   9.266,
+   76.787
+  ],
+  "Kollam|Kerala": [
+   8.887,
+   76.591
+  ],
+  "Trivandrum|Kerala": [
+   8.488,
+   76.948
+  ],
+  "Dehradun|Uttarakhand": [
+   30.326,
+   78.044
+  ],
+  "Rishikesh|Uttarakhand": [
+   30.109,
+   78.292
+  ],
+  "Haridwar|Uttarakhand": [
+   29.938,
+   78.145
+  ],
+  "Rudarpur|Uttarakhand": [
+   28.97,
+   79.392
+  ],
+  "Kashipur|Uttarakhand": [
+   29.212,
+   78.962
+  ],
+  "Haldwani|Uttarakhand": [
+   29.214,
+   79.528
+  ],
+  "Roorkee|Uttarakhand": [
+   29.869,
+   77.89
+  ],
+  "Kotdwar|Uttarakhand": [
+   29.746,
+   78.52
+  ],
+  "Chandigarh|Chandigarh": [
+   30.733,
+   76.78
+  ],
+  "Kalka|Haryana": [
+   30.838,
+   76.94
+  ],
+  "Mohali|Punjab": [
+   30.691,
+   76.711
+  ],
+  "Panchkula|Haryana": [
+   30.698,
+   76.855
+  ],
+  "Rajpura|Punjab": [
+   30.478,
+   76.594
+  ],
+  "Shimla|Himachal Pradesh": [
+   31.104,
+   77.171
+  ],
+  "Kullu|Himachal Pradesh": [
+   31.958,
+   77.109
   ]
  },
  "unserved": {
@@ -767,14 +1463,6 @@
    19.055,
    72.869
   ],
-  "navi mumbai": [
-   19.031,
-   73.02
-  ],
-  "thane": [
-   19.194,
-   72.97
-  ],
   "nagpur": [
    21.15,
    79.082
@@ -783,10 +1471,6 @@
    28.666,
    77.217
   ],
-  "new delhi": [
-   28.614,
-   77.209
-  ],
   "noida": [
    28.571,
    77.327
@@ -794,10 +1478,6 @@
   "greater noida": [
    28.467,
    77.514
-  ],
-  "gurgaon": [
-   28.465,
-   77.03
   ],
   "gurugram": [
    28.465,
@@ -812,10 +1492,6 @@
    77.412
   ],
   "bangalore": [
-   12.977,
-   77.59
-  ],
-  "bengaluru": [
    12.977,
    77.59
   ],
@@ -1154,14 +1830,6 @@
   "ladakh": [
    33.946,
    77.657
-  ],
-  "delhi ncr": [
-   28.666,
-   77.217
-  ],
-  "ncr": [
-   28.666,
-   77.217
   ]
  }
 }
