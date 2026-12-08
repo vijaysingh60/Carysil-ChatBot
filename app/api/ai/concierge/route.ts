@@ -29,6 +29,7 @@ import {
   type ConversationMessage,
 } from "@/lib/followupEngine";
 import { detectSalesIntent } from "@/lib/intentDetection";
+import { matchProductsByName } from "@/lib/productNameMatch";
 import {
   clearDeferredProductQuery,
   getDeferredProductQuery,
@@ -76,6 +77,7 @@ import {
 import {
   type Product,
   dedupeProductsById,
+  fetchAllActiveProducts,
   filterByIntent,
   getSearchCategories,
   enrichProductIntent,
@@ -555,6 +557,51 @@ async function handleConcierge(request: Request): Promise<Response> {
         aiUsed: true,
         error: undefined,
         followups: planned.followups,
+        sessionId: activeSessionId,
+      });
+    }
+
+    // The shopper typed a product name ("serene d100b"): answer with that product. Needs no AI call, so it also works
+    // when intent detection is unavailable - see lib/productNameMatch.ts.
+    const namedProducts = matchProductsByName(userRawMessage, await fetchAllActiveProducts().catch(() => []));
+    if (namedProducts.length > 0) {
+      const shown = namedProducts.slice(0, 4);
+      const reply =
+        namedProducts.length === 1
+          ? `Here’s the ${shown[0].name}. Would you like help finding a dealer for it?`
+          : `I found ${namedProducts.length} products matching that name. Here ${shown.length < namedProducts.length ? "are the closest" : "they are"}. Which one do you mean?`;
+      const salesIntent = detectSalesIntent(userRawMessage, undefined, history);
+      await storeChatEvent({
+        sessionId: activeSessionId,
+        role: "assistant",
+        message: reply,
+        eventType: "assistant_message",
+        metadata: { productNameMatch: true, productIds: shown.map((p) => p.id) },
+      });
+      await storeAnalyticsEvent({
+        sessionId: activeSessionId,
+        query: userRawMessage,
+        detectedIntent: salesIntent.intent,
+        category: salesIntent.category ?? shown[0].category,
+        budgetType: salesIntent.budget_type,
+        city: salesIntent.city,
+      });
+      return NextResponse.json({
+        result: reply,
+        recommendations: shown.map((p) => ({
+          id: p.id,
+          name: p.name,
+          category: p.category,
+          price: p.price,
+          image_url: p.image_url,
+          url: p.url,
+          description: p.description,
+        })),
+        dealers: [],
+        reasoning: null,
+        aiUsed: false,
+        error: undefined,
+        followups: [],
         sessionId: activeSessionId,
       });
     }
