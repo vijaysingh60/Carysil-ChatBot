@@ -1,0 +1,86 @@
+{
+  "name": "The Farmhouse Collection",
+  "year": "2027",
+  "host": "Bobby Deol",
+  "lockup": "Live The Carysil Life",
+  "url": "https://carysil.com/farmhouse-collection",
+  "products": [
+    {
+      "piece": "faucet",
+      "id": "magic-6-in-1",
+      "name": "Magic 6-in-1 Faucet",
+      "category": "Faucet",
+      "preorder": false,
+      "description": "Kitchen faucet with six functions: domestic hot & cold, boiling, chilled, sparkling and ambient filtered water, with touch controls.",
+      "url": "https://carysil.com/products/faucets/magic-6-in-1",
+      "image_url": "https://cdn.sanity.io/images/rju1k71l/production/281f060d678c0956a69be68cf7b94917ce1b130a-695x828.jpg"
+    },
+    {
+      "piece": "sink",
+      "id": "retro-a100-farmhouse-granite-kitchen-sink",
+      "name": "Retro A100",
+      "category": "Sink",
+      "preorder": false,
+      "description": "Farmhouse granite single-bowl kitchen sink. 865 × 540 mm; bowl 783 × 426 × 229 mm.",
+      "url": "https://carysil.com/products/single-bowl/retro-a100-farmhouse-granite-kitchen-sink",
+      "image_url": "https://cdn.sanity.io/images/rju1k71l/production/c151239faf6c02421135cfcbc22b8bbf6b1f8102-1128x727.webp"
+    },
+    {
+      "piece": "oven",
+      "id": "rustic-classic-electric-oven-60-cm",
+      "name": "Rustic Classic Oven (RO OV EL 60 9F GF)",
+      "category": "Appliance",
+      "preorder": false,
+      "description": "Built-in 60 cm electric oven, black with brass handle and dials, 2261 W.",
+      "url": "https://carysil.com/cx/rustic-classic-electric-oven-60-cm",
+      "image_url": "https://cdn.sanity.io/images/rju1k71l/production/c2603ac147ef6dcca68ae0775bdc9a859e16d7a7-3762x3756.png"
+    },
+    {
+      "piece": "coffee",
+      "id": "piccola-semi-professional-coffee-machine",
+      "name": "Piccola Coffee Machine",
+      "category": "Appliance",
+      "preorder": true,
+      "description": "Semi-professional single-group coffee machine: 3 L water tank, 1.8 L boiler, 1.2 kW, steam and hot-water wands.",
+      "url": "https://carysil.com/products/la-carysil-coffee-machine-and-grinder/piccola-semi-professional-coffee-machine",
+      "image_url": "https://cdn.sanity.io/images/rju1k71l/production/c888dd49c252ee171ebd6ebc346f9c95c84305b9-2000x2000.jpg"
+    },
+    {
+      "piece": "chiller",
+      "id": "wine-chiller-77-bottles",
+      "name": "CW 77 Wine Chiller",
+      "category": "Appliance",
+      "preorder": false,
+      "description": "Wine chiller for 77 bottles with seven slide-out wooden shelves and a full-height glass door.",
+      "url": "https://carysil.com/products/wine-chiller/wine-chiller-77-bottles",
+      "image_url": "https://cdn.sanity.io/images/rju1k71l/production/e7457b6015a78ba07fc5c7204ddfc20e9090cc4b-1500x1500.jpg"
+    },
+    {
+      "piece": "grill",
+      "id": "built-in-grill-4-burner",
+      "name": "Built-in Grill, 4 Burner",
+      "category": "Appliance",
+      "preorder": true,
+      "description": "Built-in outdoor grill with four 2.93 kW main burners.",
+      "url": "https://carysil.com/products/built-in-barbeque/built-in-grill-4-burner",
+      "image_url": "https://cdn.sanity.io/images/rju1k71l/production/977ed6d6956bbf4e2cdf0f696b90e4370d6ab7bb-450x324.webp"
+    },
+    {
+      "piece": "barbeque",
+      "id": "barbeque-station",
+      "name": "Barbeque Station",
+      "category": "Appliance",
+      "preorder": true,
+      "description": "Stainless steel outdoor kitchen with grill, plancha, sink and fridge. 276 × 63 × 120 cm, 27.3 kW.",
+      "url": "https://carysil.com/products/built-in-barbeque/barbeque-station",
+      "image_url": "https://cdn.sanity.io/images/rju1k71l/production/e90eb7c1fe744b1fc2cca7103b84474b7e71445d-1679x836.webp"
+    }
+  ],
+  "studios": [
+    "Ahmedabad: Showroom No. 6, Binori B Square III, Sindhu Bhavan Road, Bodakdev 380054",
+    "Gurugram: SCO 298, Sector 29, 122001",
+    "Pune: Shop No. 6 & 7, Shangrila Garden, Bund Garden Road 411001",
+    "Mumbai: Unit No. 14, Ground Floor, Laxmi Business Park, New Link Road, Andheri West 400053",
+    "Hyderabad: Shop No. 101, Raichanani Capital, Road No. 12, Banjara Hills 500034"
+  ]
+}

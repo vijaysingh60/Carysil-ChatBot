@@ -46,12 +46,15 @@ const slug = (s) =>
 
 const byNameCity = new Map(dealers.map((d) => [`${key(d.name)}|${key(d.city)}`, d]));
 const usedIds = new Set(dealers.map((d) => d.id));
+// The sheet's City column changes spelling between exports ("Tura Bus Tura" / "Tura"), so name + phone also identifies.
+const phoneKey = (name, phone) => (key(phone).length >= 8 ? `${key(name)}|${key(phone)}` : "");
+const byNamePhone = new Map(dealers.filter((d) => phoneKey(d.name, d.phone)).map((d) => [phoneKey(d.name, d.phone), d]));
 let filled = 0;
 let added = 0;
 
 for (const r of sheet) {
   if (!r.name || !r.city || !r.state) continue;
-  const existing = byNameCity.get(`${key(r.name)}|${key(r.city)}`);
+  const existing = byNameCity.get(`${key(r.name)}|${key(r.city)}`) ?? byNamePhone.get(phoneKey(r.name, r.phone));
   if (existing) {
     let touched = false;
     if (!existing.address && r.address) (existing.address = r.address), (touched = true);
@@ -75,6 +78,7 @@ for (const r of sheet) {
   };
   dealers.push(dealer);
   byNameCity.set(`${key(r.name)}|${key(r.city)}`, dealer);
+  if (phoneKey(r.name, r.phone)) byNamePhone.set(phoneKey(r.name, r.phone), dealer);
   added++;
 }
 

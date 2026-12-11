@@ -597,7 +597,7 @@ export function dealerFollowupQuestion(input: {
       ? `Would you like tailored Carysil product suggestions to discuss when you reach out in ${place}?`
       : "Would you like tailored Carysil product suggestions to discuss when you reach out to a dealer?";
   }
-  return "Would you like tailored Carysil product ideas from our catalogue for your kitchen or bathroom?";
+  return "Would you like tailored Carysil product ideas from our catalogue for your kitchen?";
 }
 
 export function inferDealerLocationFromMessage(

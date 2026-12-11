@@ -555,7 +555,7 @@ export function ChatWidget({ embedded = false }: { embedded?: boolean }) {
                   )}
                   {m.role === "assistant" && m.recommendations && m.recommendations.length > 0 && (
                     <div className="mt-2.5 space-y-2">
-                      {m.recommendations.slice(0, 4).map((rec) => (
+                      {m.recommendations.slice(0, 8).map((rec) => (
                         <a
                           key={rec.id}
                           href={rec.url || "#"}

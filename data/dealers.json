@@ -20318,5 +20318,555 @@
     "products_supported": [],
     "contact_email": "",
     "phone": "9816200750"
+  },
+  {
+    "id": "sai-balajimarketing-visakhapatnam",
+    "name": "Sai Balajimarketing",
+    "address": "Rama Talkies Road",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9246631915"
+  },
+  {
+    "id": "gayathi-enterprises-visakhapatnam",
+    "name": "Gayathi Enterprises",
+    "address": "Gajuwaka",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9848199518"
+  },
+  {
+    "id": "raise-and-raise-visakhapatnam",
+    "name": "Raise & Raise",
+    "address": "Mvp Colony",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "7893091689"
+  },
+  {
+    "id": "aditya-enterprises-vizianagaram",
+    "name": "Aditya Enterprises",
+    "address": "Vizainagaram",
+    "city": "Vizianagaram",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9966939396"
+  },
+  {
+    "id": "ome-agencies-kakinada",
+    "name": "Ome Agencies",
+    "address": "Near Spenser Spermarket",
+    "city": "Kakinada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9246633435"
+  },
+  {
+    "id": "rishi-enterprises-kakinada",
+    "name": "Rishi Enterprises",
+    "address": "Bhanugudi Junction",
+    "city": "Kakinada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9701067887"
+  },
+  {
+    "id": "paramount-marketing-visakhapatnam",
+    "name": "Paramount Marketing",
+    "address": "Diamond Parkjunction",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "8106067266"
+  },
+  {
+    "id": "nanaji-enterprises-bhimavaram",
+    "name": "Nanaji Enterprises",
+    "address": "Juvvalapalem Road",
+    "city": "Bhimavaram",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9440906882"
+  },
+  {
+    "id": "sidhartha-sanitaryware-rajahmundry",
+    "name": "Sidhartha Sanitaryware",
+    "address": "Main Road Rjy",
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9848461199"
+  },
+  {
+    "id": "sreekara-agencies-rajahmundry",
+    "name": "Sreekara Agencies",
+    "address": "Morampudi Junction",
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9849220206"
+  },
+  {
+    "id": "surya-square-rajahmundry",
+    "name": "Surya Square",
+    "address": "Opp Shyamala Dheater",
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "8297134444"
+  },
+  {
+    "id": "bath-koncepts-vijayawada",
+    "name": "Bath Koncepts",
+    "address": "Roadno-5 Govenerpeta",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9440241633"
+  },
+  {
+    "id": "sree-kanakadurga-agencies-vijayawada",
+    "name": "Sree Kanakadurga Agencies",
+    "address": "Governerpeta",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9393935005"
+  },
+  {
+    "id": "pavan-gruha-lakshmi-kitchen-gallery-vijayawada",
+    "name": "Pavan Gruha Lakshmi Kitchen Gallery",
+    "address": "Benzcircle",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9848334242"
+  },
+  {
+    "id": "koppuruvari-enterprises-guntur",
+    "name": "Koppuruvari Enterprises",
+    "address": "Bradipeeta",
+    "city": "Guntur",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9849434567"
+  },
+  {
+    "id": "k-basavaih-and-co-tirupati",
+    "name": "K Basavaih &co",
+    "address": "Nethaji Road",
+    "city": "Tirupati",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9849047240"
+  },
+  {
+    "id": "svc-ceramics-anantapur",
+    "name": "Svc Ceramics",
+    "address": "Ananthapur",
+    "city": "Anantapur",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9848129086"
+  },
+  {
+    "id": "pnr-bath-house-nellore",
+    "name": "Pnr Bath House",
+    "address": "Magunta Layout",
+    "city": "Nellore",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9949709596"
+  },
+  {
+    "id": "sree-sudhkar-agencies-proddutur",
+    "name": "Sree Sudhkar Agencies",
+    "address": "Proddutur",
+    "city": "Proddutur",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9849640473"
+  },
+  {
+    "id": "silpa-enterprises-kurnool",
+    "name": "Silpa Enterprises",
+    "address": "Opp Bus stand",
+    "city": "Kurnool",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "8121749999"
+  },
+  {
+    "id": "abc-spacery-hyderabad",
+    "name": "Abc Spacery",
+    "address": "House No 12-26/D/A/1, Survey No 675/A/1/2-675/A/2, NH 44, opposite Mayfair Convention Center, Shamshabad, Hyderabad, Telangana 501218",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "8129942541"
+  },
+  {
+    "id": "k-v-s-granite-hyderabad",
+    "name": "K V S Granite",
+    "address": "Pillar No 611, Near, Plot No 163, Mathrusree Nagar, Hafeezpet, Hyderabad, Telangana 500049",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9849090555"
+  },
+  {
+    "id": "sai-praneetha-enterprises-hyderabad",
+    "name": "Sai Praneetha Enterprises",
+    "address": "S.no: 43/6, beside Sadhana school, Nallagandla, Hyderabad, Telangana 500019",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9676613555"
+  },
+  {
+    "id": "jagadeshwara-sanitary-mart-hyderabad",
+    "name": "Jagadeshwara Sanitary Mart",
+    "address": "Shop no 7-3-17, Near Registration Office, Nagarjuna Sagar Ring Rd, beside sri rama kanta, Hyderabad, Telangana 500079",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "8143320489"
+  },
+  {
+    "id": "om-marmo-world-pvt-ltd-hyderabad",
+    "name": "Om Marmo World Pvt Ltd",
+    "address": "Before Flyover, Opp. Cyberabad Police Commissioner Office Gachi Bowli, Hyderabad, Telangana 500032",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9000116221"
+  },
+  {
+    "id": "balaji-enterprises-hyderabad",
+    "name": "Balaji Enterprises",
+    "address": "F8JX+3WH, Narne Estate Rd, Prem Nagar, Hafeezpet, Hyderabad, Telangana 500084",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "7296972460"
+  },
+  {
+    "id": "relax-bath-world-hyderabad",
+    "name": "Relax Bath World",
+    "address": "Shop No-2, Aakruthi Plaza, Stadium Road, opposite Metro Pillar C1546, Sri Krishna Nagar, Yousufguda, Hyderabad, Telangana 500045",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9000057211"
+  },
+  {
+    "id": "rainbow-sanitary-hyderabad",
+    "name": "Rainbow Sanitary",
+    "address": "Pillar No 44, Survey No, Andhra Bank ATM, 12-2, 728/1/16&17, Rethi Bowli Rd, nearby Dwaraka Honda Showroom, Dilshad Nagar Colony, Mehdipatnam, Hyderabad, Telangana 500006",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9391005309"
+  },
+  {
+    "id": "aspire-enterprises-hyderabad",
+    "name": "Aspire Enterprises",
+    "address": "4-1-581/A/2, Wanaparthi Colony, Troop Bazaar, Koti, Hyderabad, Telangana 500001",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9000009791"
+  },
+  {
+    "id": "sarada-sanitary-store-hyderabad",
+    "name": "Sarada Sanitary Store",
+    "address": "Tulasi Apartments, 200/G2, Srinagar Colony Main Rd, Sri Nagar Colony, Kamalapuri Colony, Jubilee Hills, Hyderabad, Telangana 500073",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9393307702"
+  },
+  {
+    "id": "deccan-sanitation-hyderabad",
+    "name": "Deccan Sanitation",
+    "address": "Shop No 70-71, Metro Pillar No C-1551, Sri Krishna Nagar, Jubilee Hills, nearby Spicy Restaurant, Yousufguda, Hyderabad, Telangana 500045",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "8978626532"
+  },
+  {
+    "id": "ramdev-sanitaryware-hyderabad",
+    "name": "Ramdev Sanitaryware",
+    "address": "Sy.No 95, X-Rds, No.5&6, Doolapally Rd, opp. Fairmount Down Town, Sri Ganesh Nagar, Kompally, Hyderabad, Secunderabad, Telangana 500100",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9502131297"
+  },
+  {
+    "id": "rudra-eletronics-armoor-nizamabad",
+    "name": "Rudra Eletronics -Armoor",
+    "address": "Vidya Nagar Colony, Mahalaxmi Colony, Armur, Telangana 503224",
+    "city": "Nizamabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9885549091"
+  },
+  {
+    "id": "casa-appliances-hyderabad",
+    "name": "Casa Appliances",
+    "address": "Shop No : 169, Rd Number 1, opp. Dr Kiran’s Eye Hospitals, Kukatpally Housing Board Colony, K P H B Phase 1, Kukatpally, Hyderabad, Telangana 500072",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9908466466"
+  },
+  {
+    "id": "stonix-culture-hyderabad",
+    "name": "Stonix Culture",
+    "address": "8 Ground Floor, Premises 3, 833 61, Srinagar Colony Main Rd, Phase 1, Kamalapuri Colony, Banjara Hills, Hyderabad, Telangana 500073",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9848998989"
+  },
+  {
+    "id": "hanuman-enterprises-pvt-ltd-hyderabad",
+    "name": "Hanuman Enterprises Pvt Ltd",
+    "address": "Reliance Complex, Troop Bazar Main Rd, Troop Bazaar, Koti, Hyderabad, Telangana 500001",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "7997900020"
+  },
+  {
+    "id": "a-plus-hyderabad",
+    "name": "A Plus",
+    "address": "1st & 3rd Floor, 8-2, 293/K/311, above Ather Auto, Phase 3, Kamalapuri Colony, Jubilee Hills, Hyderabad, Telangana 500045",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9848034527"
+  },
+  {
+    "id": "venus-enterprises-palakollu",
+    "name": "Venus Enterprises",
+    "address": "Main road, Palakollu, Westgodavari, Andhrapradesh-534260",
+    "city": "Palakollu",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9849467673"
+  },
+  {
+    "id": "nanaji-enterprises-tb-bhimavaram",
+    "name": "Nanaji Enterprises-Tb",
+    "address": "Ganesh Bhavan, Near Ratnam Lodge, Beside Sree Furnitures, Bazar-534202.",
+    "city": "Bhimavaram",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9440906882"
+  },
+  {
+    "id": "sree-gayathri-enterprises-visakhapatnam",
+    "name": "Sree Gayathri Enterprises",
+    "address": "13-3, NH16, Sri Nagar, Gajuwaka, Andhra Pradesh 530026",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9502912543"
+  },
+  {
+    "id": "prathama-interiors-vijayawada",
+    "name": "Prathama Interiors",
+    "address": "Near Loyola College, Ramachandra nagar, Vijayawada-520008",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "8919547434"
+  },
+  {
+    "id": "the-home-vijayawada",
+    "name": "The Home",
+    "address": "27-21-28, Opp. Good Morning Hotel, Kaleshwara Rao Road, Governorpet, Vijayawada-520002",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "7382020434"
+  },
+  {
+    "id": "bath-koncept-vijayawada",
+    "name": "Bath Koncept",
+    "address": "Beside Andhra Hospital Opp Sri Ramayya Mess in Governerpet, Vijayawada-520002",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9440241633"
+  },
+  {
+    "id": "kalyani-marketing-mandapeta",
+    "name": "Kalyani Marketing",
+    "address": "RSNO31/4A, BYPASS ROAD, MANDAPETA, East Godavari, Andhra Pradesh, 533308",
+    "city": "Mandapeta",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9014277888"
+  },
+  {
+    "id": "navadurga-traders-narasapuram",
+    "name": "Navadurga Traders",
+    "address": "Narsapur, West Godavari. Godavari-534275, Andhra Pradesh.",
+    "city": "Narasapuram",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9848322118"
+  },
+  {
+    "id": "gollapudi-satyanandam-kakinada",
+    "name": "Gollapudi Satyanandam",
+    "address": "29-9-12, Mandapati Vari Street, Santa Cheruvu / Suryanarayanapuram, Kakinada, Andhra Pradesh 533001 [1, 2]",
+    "city": "Kakinada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9355356789"
+  },
+  {
+    "id": "anr-kitchen-gallery-vijayawada",
+    "name": "Anr Kitchen Gallery",
+    "address": "Near NTR cirle, Patamata, Vijayawada-520010",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9110323828"
+  },
+  {
+    "id": "sv-marketing-nellore-nellore",
+    "name": "Sv Marketing Nellore",
+    "address": "27-1-302, Main Road, Balajinagar, Nellore-524002, Andhra Pradesh.",
+    "city": "Nellore",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "8885130000"
+  },
+  {
+    "id": "gupta-stores-palakollu",
+    "name": "Gupta Stores",
+    "address": "Main road, Palakollu, Westgodavari, Andhrapradesh-534260",
+    "city": "Palakollu",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9000100488"
+  },
+  {
+    "id": "tatavarti-timber-depot-bhimavaram",
+    "name": "Tatavarti Timber Depot",
+    "address": "3-1-232/1, PP Rd, near Old Satyanarayana Talkies, Balusumoodi, Bhimavaram, Andhra Pradesh 534202",
+    "city": "Bhimavaram",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9440622009"
+  },
+  {
+    "id": "gk-electronics-gudivada",
+    "name": "Gk Electronics",
+    "address": "Vijayawada Road, near stadium, Gudivada-521301",
+    "city": "Gudivada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "7013205932"
+  },
+  {
+    "id": "diwakar-electronics-tanuku",
+    "name": "Diwakar Electronics",
+    "address": "20- 34/35 Rastrapathi Road Tanuku, Tanuku, Andhra Pradesh-534211",
+    "city": "Tanuku",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9912222567"
+  },
+  {
+    "id": "sai-agencies-guntur",
+    "name": "Sai Agencies",
+    "address": "6-29-18, GROUND FLOOR, OPPOSITE BRAHMAM GARI MATAM, LODGE CENTRE, Amaravathi Road, Guntur-522007, Andhra Pradesh",
+    "city": "Guntur",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9246483338"
+  },
+  {
+    "id": "srinivasa-agencies-nellore",
+    "name": "Srinivasa agencies",
+    "address": "15-127, Kanakamahl center, Nellore-524001",
+    "city": "Nellore",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "9959693887"
+  },
+  {
+    "id": "the-interior-brand-co-vijayawada",
+    "name": "The Interior Brand.co",
+    "address": "Above varnam cafe, 1st floor, Gurunanak colony, Vijayawada-520008",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "products_supported": [],
+    "contact_email": "",
+    "phone": "7660977771"
   }
 ]

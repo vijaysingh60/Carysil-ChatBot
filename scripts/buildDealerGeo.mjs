@@ -31,6 +31,8 @@ const STATE_BOX = {
   "West Bengal": [21.5, 27.3, 85.8, 89.9],
   Sikkim: [27.0, 28.2, 88.0, 88.95],
   "Dadra and Nagar Haveli and Daman and Diu": [19.9, 20.8, 70.8, 73.3],
+  "Andhra Pradesh": [12.6, 19.2, 76.7, 84.8],
+  Telangana: [15.8, 19.95, 77.2, 81.4],
   "Tamil Nadu": [8.0, 13.6, 76.2, 80.4],
   Kerala: [8.1, 12.8, 74.8, 77.5],
   Karnataka: [11.5, 18.5, 74.0, 78.6],

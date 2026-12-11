@@ -28,13 +28,16 @@ type PlanJson = {
   suggestion_chips: string[];
 };
 
+/** The range is for kitchens: drop "or bathroom" / "and bathrooms" if the model adds it anyway. */
+const stripBathroom = (text: string) => text.replace(/\s*(?:\/|&|\bor\b|\band\b)\s*bathrooms?\b(?!\s+cabinet)/gi, "");
+
 function sanitizeChips(raw: unknown, fallback: string[]): string[] {
   if (!Array.isArray(raw)) return fallback;
   const out: string[] = [];
   const seen = new Set<string>();
   for (const item of raw) {
     if (typeof item !== "string") continue;
-    const t = item.trim().replace(/\s+/g, " ");
+    const t = stripBathroom(item).trim().replace(/\s+/g, " ");
     if (!t || t.length > 72) continue;
     const key = t.toLowerCase();
     if (seen.has(key)) continue;
@@ -47,7 +50,7 @@ function sanitizeChips(raw: unknown, fallback: string[]): string[] {
 
 function sanitizeMessage(raw: unknown, fallback: string): string {
   if (typeof raw !== "string") return fallback;
-  const t = raw.trim().replace(/\s+/g, " ");
+  const t = stripBathroom(raw).trim().replace(/\s+/g, " ");
   if (!t) return fallback;
   return t.length > 900 ? `${t.slice(0, 897)}...` : t;
 }

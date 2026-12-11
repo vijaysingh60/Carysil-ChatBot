@@ -239,7 +239,7 @@ export async function buildIntentClarificationFollowups(
       // offering it just leads to a dead end.
       "Are you looking for a sink, faucet, disposer, hob, appliance, or accessories?",
       "Any preferred size, finish, or budget?",
-      "If you tell me what you’re installing it for (kitchen/bathroom), I can narrow it down."
+      "If you tell me how you use your kitchen sink, I can narrow it down."
     );
   }
 

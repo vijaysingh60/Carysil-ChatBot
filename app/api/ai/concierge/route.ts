@@ -30,6 +30,7 @@ import {
 } from "@/lib/followupEngine";
 import { detectSalesIntent } from "@/lib/intentDetection";
 import { matchProductsByName } from "@/lib/productNameMatch";
+import { answerCollectionQuestion, collectionPieces } from "@/lib/farmhouseCollection";
 import {
   clearDeferredProductQuery,
   getDeferredProductQuery,
@@ -82,6 +83,16 @@ import {
   getSearchCategories,
   enrichProductIntent,
 } from "./handlers/product";
+
+type DirectCard = {
+  id: string;
+  name: string;
+  category: string;
+  price?: string;
+  image_url?: string | null;
+  url?: string;
+  description?: string;
+};
 import {
   NOT_A_DEALER_CITY_REPLY,
   toTitleCaseLocation,
@@ -561,39 +572,63 @@ async function handleConcierge(request: Request): Promise<Response> {
       });
     }
 
-    // The shopper typed a product name ("serene d100b"): answer with that product. Needs no AI call, so it also works
-    // when intent detection is unavailable - see lib/productNameMatch.ts.
-    const namedProducts = matchProductsByName(userRawMessage, await fetchAllActiveProducts().catch(() => []));
-    if (namedProducts.length > 0) {
-      const shown = namedProducts.slice(0, 4);
-      const reply =
-        namedProducts.length === 1
-          ? `Here’s the ${shown[0].name}. Would you like help finding a dealer for it?`
-          : `I found ${namedProducts.length} products matching that name. Here ${shown.length < namedProducts.length ? "are the closest" : "they are"}. Which one do you mean?`;
+    // Two answers that need no AI call, so they also work when intent detection is unavailable:
+    // the Bobby Deol / Farmhouse Collection (lib/farmhouseCollection.ts), and a typed product name such as
+    // "serene d100b" (lib/productNameMatch.ts). Both reply with product cards.
+    const collectionAnswer = answerCollectionQuestion(userRawMessage);
+    let direct: { reply: string; cards: DirectCard[]; followups: string[]; reason: string } | null = collectionAnswer
+      ? {
+          reply: collectionAnswer.message,
+          cards: collectionAnswer.pieces,
+          followups: collectionAnswer.followups,
+          reason: "farmhouseCollection",
+        }
+      : null;
+    if (!direct) {
+      const catalog: DirectCard[] = await fetchAllActiveProducts().catch(() => []);
+      const inCatalog = new Set(catalog.map((p) => p.id));
+      const named = matchProductsByName(userRawMessage, [
+        ...catalog,
+        ...collectionPieces.filter((p) => !inCatalog.has(p.id)),
+      ]);
+      if (named.length > 0) {
+        const shown = named.slice(0, 4);
+        direct = {
+          reply:
+            named.length === 1
+              ? `Here’s the ${shown[0].name}. Would you like help finding a dealer for it?`
+              : `I found ${named.length} products matching that name. Here ${shown.length < named.length ? "are the closest" : "they are"}. Which one do you mean?`,
+          cards: shown,
+          followups: [],
+          reason: "productNameMatch",
+        };
+      }
+    }
+    if (direct) {
       const salesIntent = detectSalesIntent(userRawMessage, undefined, history);
       await storeChatEvent({
         sessionId: activeSessionId,
         role: "assistant",
-        message: reply,
+        message: direct.reply,
         eventType: "assistant_message",
-        metadata: { productNameMatch: true, productIds: shown.map((p) => p.id) },
+        metadata: { [direct.reason]: true, productIds: direct.cards.map((p) => p.id) },
       });
       await storeAnalyticsEvent({
         sessionId: activeSessionId,
         query: userRawMessage,
         detectedIntent: salesIntent.intent,
-        category: salesIntent.category ?? shown[0].category,
+        category: salesIntent.category ?? direct.cards[0]?.category,
         budgetType: salesIntent.budget_type,
         city: salesIntent.city,
       });
       return NextResponse.json({
-        result: reply,
-        recommendations: shown.map((p) => ({
+        result: direct.reply,
+        recommendations: direct.cards.map((p) => ({
           id: p.id,
           name: p.name,
           category: p.category,
           price: p.price,
-          image_url: p.image_url,
+          image_url: p.image_url ?? undefined,
           url: p.url,
           description: p.description,
         })),
@@ -601,7 +636,7 @@ async function handleConcierge(request: Request): Promise<Response> {
         reasoning: null,
         aiUsed: false,
         error: undefined,
-        followups: [],
+        followups: direct.followups,
         sessionId: activeSessionId,
       });
     }

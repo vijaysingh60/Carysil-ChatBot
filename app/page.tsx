@@ -11,7 +11,7 @@ export default function HomePage() {
             AI-Powered Concierge
           </p>
           <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">
-            Find the right Carysil products for your kitchen & bathroom
+            Find the right Carysil products for your kitchen
           </h1>
           <p className="mt-5 text-lg text-gray-300">
             Get personalised recommendations for sinks, faucets, food waste disposers, and more. Ask about dealers, installation, or design—our assistant is here to help.

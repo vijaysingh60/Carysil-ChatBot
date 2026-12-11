@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-22",
+ "generated": "2026-12-11",
  "served": {
   "Bhavnagar|Gujarat": [
    21.772,
@@ -1432,6 +1432,82 @@
   "Kullu|Himachal Pradesh": [
    31.958,
    77.109
+  ],
+  "Visakhapatnam|Andhra Pradesh": [
+   17.694,
+   83.292
+  ],
+  "Vizianagaram|Andhra Pradesh": [
+   18.114,
+   83.411
+  ],
+  "Kakinada|Andhra Pradesh": [
+   16.944,
+   82.235
+  ],
+  "Bhimavaram|Andhra Pradesh": [
+   16.543,
+   81.527
+  ],
+  "Rajahmundry|Andhra Pradesh": [
+   17.005,
+   81.78
+  ],
+  "Vijayawada|Andhra Pradesh": [
+   16.519,
+   80.624
+  ],
+  "Guntur|Andhra Pradesh": [
+   16.292,
+   80.454
+  ],
+  "Tirupati|Andhra Pradesh": [
+   13.632,
+   79.423
+  ],
+  "Anantapur|Andhra Pradesh": [
+   14.678,
+   77.607
+  ],
+  "Nellore|Andhra Pradesh": [
+   14.449,
+   79.987
+  ],
+  "Proddutur|Andhra Pradesh": [
+   14.749,
+   78.551
+  ],
+  "Kurnool|Andhra Pradesh": [
+   15.831,
+   78.043
+  ],
+  "Hyderabad|Telangana": [
+   17.361,
+   78.474
+  ],
+  "Nizamabad|Telangana": [
+   18.673,
+   78.098
+  ],
+  "Palakollu|Andhra Pradesh": [
+   16.518,
+   81.725
+  ],
+  "Mandapeta|Andhra Pradesh": [
+   16.863,
+   81.93
+  ],
+  "Narasapuram|Andhra Pradesh": [
+   16.439,
+   81.701
+  ],
+  "Gudivada|Andhra Pradesh": [
+   16.433,
+   80.994
+  ],
+  "Tanuku|Andhra Pradesh": [
+   16.753,
+   81.676
   ]
  },
  "unserved": {
